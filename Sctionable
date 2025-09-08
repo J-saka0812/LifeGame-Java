@@ -1,0 +1,7 @@
+public interface Actionable {
+	
+	public abstract void Loto(Player player);
+	public abstract void GoTrip(Player player);
+	public abstract void GoAbroadTrip(Player player);
+	
+}
