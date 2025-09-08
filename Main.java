@@ -72,10 +72,3 @@ public class Main {
         }
 
     }
-
-// }
-//   if (!p1.getGoal()) {
-//       p1.Step(p1, gm.getMasList());
-//   }
-//   if (!p2.getGoal()) {
-//       p2.Step(p2, gm.getMasList());

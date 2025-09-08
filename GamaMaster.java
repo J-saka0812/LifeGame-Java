@@ -90,41 +90,6 @@ public class GamaMaster {
         return this.playerList = pList;
     }
 
-    // public Player Step(Player player) {
-    //     int stepNum;
-    //     System.out.print(player.name + player.num + "のターンなのだ！");
-    //     System.out.print("サイコロを振るのだ！");
-    //     sc.nextLine();
-    //     stepNum = rand.nextInt(6) + 1;
-    //     System.out.println(stepNum);
-    //     System.out.println("");
-    //     System.out.println("-----------------------");
-    //     System.out.println("");
-    //     System.out.println(stepNum + "マス進むのだ！");
-    //     player.nowMas += stepNum;
-    //     Mas stepMas = masList.get(player.nowMas);
-    //     if (stepMas instanceof IncomeMas) {
-    //         System.out.println("");
-    //         System.out.println("やった" + ((IncomeMas) stepMas).masName + "なのだ！");
-    //         stepMas.IncomePattern(player);
-    //     } else if (stepMas instanceof PayMas) {
-    //         stepMas.PayPattern(player);
-    //     } else if (stepMas instanceof EventMas) {
-    //         int eventPattern = rand.nextInt((3) + 1);
-    //         switch (eventPattern) {
-    //             case 1:
-    //                 stepMas.Loto(player);
-    //                 break;
-    //             case 2:
-    //                 stepMas.GoTrip(player);
-    //                 break;
-    //             case 3:
-    //                 stepMas.GoAbroadTrip(player);
-    //         }
-    //     }
-    //     return player;
-    // }
-
     public void Result(ArrayList<Player> playerList) {
         System.out.println("---結果発表なのだー！！---");
         System.out.println("-----------------------");
